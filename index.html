@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Adding Footer</title>
+  <style>
+    body {
+      background-color: #b4b1b1;
+      font-family: "Kalnia Glaze", serif;
+      margin: 0;
+      padding: 0;
+    }
+
+    /* Footer Section */
+    .footer-section {
+      background: #151414;
+      position: relative;
+      width: 100%;
+      color: #fff;
+      margin-top: 50px;
+    }
+
+    .footer-content {
+      max-width: 1200px;
+      margin: auto;
+      padding: 40px 20px;
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+    }
+
+    .footer-logo img {
+      max-width: 180px;
+    }
+
+    .footer-text p {
+      margin: 15px 0;
+      font-size: 14px;
+      color: #7e7e7e;
+      line-height: 22px;
+    }
+
+    .footer-widget-heading h3 {
+      color: #fff;
+      font-size: 20px;
+      font-weight: 600;
+      margin-bottom: 20px;
+      position: relative;
+    }
+
+    .footer-widget-heading h3::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: -8px;
+      height: 2px;
+      width: 50px;
+      background: #ff5e14;
+    }
+
+    .footer-widget ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .footer-widget ul li {
+      margin-bottom: 10px;
+    }
+
+    .footer-widget ul li a {
+      color: #878787;
+      text-decoration: none;
+    }
+
+    .footer-widget ul li a:hover {
+      color: #ff5e14;
+    }
+
+    .footer-social-icon a {
+      display: inline-block;
+      margin-right: 10px;
+      text-decoration: none;
+      color: #fff;
+    }
+
+    .footer-social-icon i {
+      height: 35px;
+      width: 35px;
+      line-height: 35px;
+      text-align: center;
+      border-radius: 50%;
+      display: inline-block;
+    }
+
+    .facebook-bg { background: #3B5998; }
+    .twitter-bg { background: #55ACEE; }
+    .google-bg { background: #DD4B39; }
+
+    .copyright-area {
+      background: #202020;
+      padding: 15px 0;
+      text-align: center;
+    }
+
+    .copyright-text p {
+      margin: 0;
+      font-size: 14px;
+      color: #878787;
+    }
+
+    .copyright-text p a {
+      color: #ff5e14;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <h1>Let’s Add Footer</h1>
+  <p>Scroll down to see the footer.</p>
+  <p>Lorem ipsum text… (add content here to test scrolling).</p>
+  <p style="margin-bottom: 600px;">Extra spacing to push footer down.</p>
+
+  <!-- Footer -->
+  <footer class="footer-section">
+    <div class="footer-content">
+      <div class="footer-logo">
+        <img src="https://dummyimage.com/180x60/000/fff&text=LOGO" alt="Logo">
+        <div class="footer-text">
+          <p>Your company description goes here. Add about/contact details.</p>
+        </div>
+      </div>
+
+      <div class="footer-widget">
+        <div class="footer-widget-heading">
+          <h3>Useful Links</h3>
+        </div>
+        <ul>
+          <li><a href="#">About</a></li>
+          <li><a href="#">Products</a></li>
+          <li><a href="#">Support</a></li>
+          <li><a href="#">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-widget">
+        <div class="footer-widget-heading">
+          <h3>Follow Us</h3>
+        </div>
+        <div class="footer-social-icon">
+          <a href="#" class="facebook-bg"><i>F</i></a>
+          <a href="#" class="twitter-bg"><i>T</i></a>
+          <a href="#" class="google-bg"><i>G+</i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="copyright-area">
+      <div class="copyright-text">
+        <p>&copy; 2025 Your Company. All Rights Reserved. | Designed by <a href="#">You</a></p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
